@@ -1,4 +1,4 @@
-# jellyfish_recoding
+# Jellyfish_recoding
 Jellyfish recoding is wirrten by rust. This is an app screen recoder.
 
 [English](#english) | [Tiếng Việt](#tiếng-việt)
